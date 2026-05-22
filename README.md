@@ -36,7 +36,7 @@ A Python-based SSH brute force detection tool with threat intelligence enrichmen
 
 ```bash
 # Clone repository
-git clone https://github.com/YOUR_USERNAME/ssh-brute-force-detector.git
+git clone https://github.com/christabel022003/ssh-brute-force-detector.git
 cd ssh-brute-force-detector
 
 # Setup virtual environment
